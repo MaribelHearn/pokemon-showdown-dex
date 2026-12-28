@@ -601,7 +601,7 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 
 		var angrybirdsFaintCry = ['Angry Bird', 'Big Brother'];
 
-		const shinyCry = ['Andross', 'Angry Bird', 'Big Brother', 'Ganondorf', 'Mario', 'Luigi', 'Bowser', 'Nyan Cat', 'Zeeky H. Bomb'];
+		var shinyCry = ['Andross', 'Angry Bird', 'Big Brother', 'Ganondorf', 'Mario', 'Luigi', 'Bowser', 'Nyan Cat', 'Zeeky H. Bomb'];
 
 		if (touhouFaintCry.includes(pokemon.name)) {
 			faintCry = 'touhou';
