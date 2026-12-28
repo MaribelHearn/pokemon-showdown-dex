@@ -605,7 +605,7 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 
 		var labyrinthFaintCry = ['Hibachi', 'Hibachi 2', 'Evaccania DOOM', 'Berserk Maribel', 'Serpent of Chaos', '*** WINNER ***'];
 
-		var gen4FaintCry = ['Ace Trainer', 'Crasher Wake', 'Super Nerd', 'Veteran'];
+		var gen4FaintCry = ['Ace Trainer', 'Crasher Wake', 'Dennis', 'Mega Dennis', 'Super Nerd', 'Veteran'];
 
 		var hrtpFaintCry = ['Sariel', 'Konngara', 'Shingyoku', 'Shingyoku-Priest', 'Shingyoku-Priestess'];
 
