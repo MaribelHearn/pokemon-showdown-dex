@@ -560,8 +560,18 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 
 		var digitalCry = ['Internet Explorer', 'Inori Aizawa', 'Microsoft Edge', 'Mozilla Firefox', 'Google Chrome', 'Recycle Bin'];
 
+		var fairyCry = ['Cirno', 'Achi Cirno', 'Sunny Milk', 'Star Sapphire', 'Luna Child', 'Daiyousei'];
+
+		var hrtpCry = ['Sariel', 'Shingyoku', 'Shingyoku-Priest', 'Shingyoku-Priestess'];
+
 		if (digitalCry.includes(pokemon.name)) {
 			cry = 'digital-entry';
+		}
+		else if (fairyCry.includes(pokemon.name)) {
+			cry = 'fairy-entry';
+		}
+		else if (hrtpCry.includes(pokemon.name)) {
+			cry = 'hrtp-entry';
 		}
 
 		buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + cry + '.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + cry + '.mp3">Play</a></audio></li>';
@@ -585,9 +595,11 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 
 		var labyrinthFaintCry = ['Hibachi', 'Hibachi 2', 'Evaccania DOOM', 'Berserk Maribel', 'Serpent of Chaos', '*** WINNER ***'];
 
-		var angrybirdsFaintCry = ['Angry Bird', 'Big Brother'];
+		var gen4FaintCry = ['Ace Trainer', 'Crasher Wake', 'Super Nerd', 'Veteran'];
 
-		//var marioFaintCry = ['Mario', 'Paper Mario', 'Malleo', 'Luigi', 'Mr. L', 'Weegee', 'Baby Bowser', 'Giga Bowser', 'Dry Bowser', 'Boo', 'Boolussus', 'King Boo', 'Wiggler', 'Angry Wiggler'];
+		var hrtpFaintCry = ['Sariel', 'Konngara', 'Shingyoku', 'Shingyoku-Priest', 'Shingyoku-Priestess'];
+
+		var angrybirdsFaintCry = ['Angry Bird', 'Big Brother'];
 
 		const shinyCry = ['Andross', 'Angry Bird', 'Big Brother', 'Ganondorf', 'Mario', 'Luigi', 'Bowser', 'Nyan Cat', 'Zeeky H. Bomb'];
 
@@ -605,6 +617,12 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 		}
 		else if (labyrinthFaintCry.includes(pokemon.name)) {
 			faintCry = 'lot';
+		}
+		else if (gen4FaintCry.includes(pokemon.speciesForme)) {
+			faintCry = 'gen4';
+		}
+		else if (hrtpFaintCry.includes(pokemon.speciesForme)) {
+			faintCry = 'hrtp';
 		}
 		else if (angrybirdsFaintCry.includes(pokemon.speciesForme)) {
 			faintCry = 'angrybird';
