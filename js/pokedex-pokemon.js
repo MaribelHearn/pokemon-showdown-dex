@@ -618,13 +618,13 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 		else if (labyrinthFaintCry.includes(pokemon.name)) {
 			faintCry = 'lot';
 		}
-		else if (gen4FaintCry.includes(pokemon.speciesForme)) {
+		else if (gen4FaintCry.includes(pokemon.name)) {
 			faintCry = 'gen4';
 		}
-		else if (hrtpFaintCry.includes(pokemon.speciesForme)) {
+		else if (hrtpFaintCry.includes(pokemon.name)) {
 			faintCry = 'hrtp';
 		}
-		else if (angrybirdsFaintCry.includes(pokemon.speciesForme)) {
+		else if (angrybirdsFaintCry.includes(pokemon.name)) {
 			faintCry = 'angrybird';
 		}
 
