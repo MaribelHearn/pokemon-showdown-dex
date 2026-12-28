@@ -566,6 +566,8 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 
 		var pcbCry = ['Letty', 'Alice', 'Yuyuko', 'Ran'];
 
+		var inCry = ['Wriggle', 'Mystia', 'Keine', 'Keine-Hakutaku', 'Eirin', 'Kaguya', 'Mokou'];
+
 		if (digitalCry.includes(pokemon.name)) {
 			cry = 'digital-entry';
 		}
@@ -577,6 +579,9 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 		}
 		else if (pcbCry.includes(pokemon.name)) {
 			cry = 'hrtp-entry';
+		}
+		else if (inCry.includes(pokemon.name)) {
+			cry = 'in-entry';
 		}
 
 		buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + cry + '.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + cry + '.mp3">Play</a></audio></li>';
