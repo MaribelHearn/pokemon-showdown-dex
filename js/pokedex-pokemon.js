@@ -564,6 +564,8 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 
 		var hrtpCry = ['Sariel', 'Shingyoku', 'Shingyoku-Priest', 'Shingyoku-Priestess'];
 
+		var pcbCry = ['Letty', 'Alice', 'Yuyuko', 'Ran'];
+
 		if (digitalCry.includes(pokemon.name)) {
 			cry = 'digital-entry';
 		}
@@ -571,6 +573,9 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 			cry = 'fairy-entry';
 		}
 		else if (hrtpCry.includes(pokemon.name)) {
+			cry = 'hrtp-entry';
+		}
+		else if (pcbCry.includes(pokemon.name)) {
 			cry = 'hrtp-entry';
 		}
 
