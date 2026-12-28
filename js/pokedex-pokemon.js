@@ -578,7 +578,7 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 			cry = 'hrtp-entry';
 		}
 		else if (pcbCry.includes(pokemon.name)) {
-			cry = 'hrtp-entry';
+			cry = 'pcb-entry';
 		}
 		else if (inCry.includes(pokemon.name)) {
 			cry = 'in-entry';
