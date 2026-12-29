@@ -564,9 +564,9 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 
 		var hrtpCry = ['Sariel', 'Shingyoku', 'Shingyoku-Priest', 'Shingyoku-Priestess'];
 
-		var pcbCry = ['Letty', 'Alice', 'Yuyuko', 'Ran'];
+		var pcbCry = ['Alice', 'Yuyuko', 'Ran'];
 
-		var inCry = ['Wriggle', 'Mystia', 'Keine', 'Keine-Hakutaku', 'Eirin', 'Kaguya', 'Mokou'];
+		var inCry = ['Wriggle', 'Mystia', 'Eirin', 'Kaguya'];
 
 		if (digitalCry.includes(pokemon.name)) {
 			cry = 'digital-entry';
