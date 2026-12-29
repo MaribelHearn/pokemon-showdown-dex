@@ -560,8 +560,6 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 
 		var digitalCry = ['Internet Explorer', 'Inori Aizawa', 'Microsoft Edge', 'Mozilla Firefox', 'Google Chrome', 'Recycle Bin'];
 
-		var fairyCry = ['Cirno', 'Achi Cirno', 'Sunny Milk', 'Star Sapphire', 'Luna Child', 'Daiyousei'];
-
 		var hrtpCry = ['Sariel', 'Shingyoku', 'Shingyoku-Priest', 'Shingyoku-Priestess'];
 
 		var pcbCry = ['Alice', 'Yuyuko', 'Ran'];
@@ -570,9 +568,6 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 
 		if (digitalCry.includes(pokemon.name)) {
 			cry = 'digital-entry';
-		}
-		else if (fairyCry.includes(pokemon.name)) {
-			cry = 'fairy-entry';
 		}
 		else if (hrtpCry.includes(pokemon.name)) {
 			cry = 'hrtp-entry';
