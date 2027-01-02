@@ -554,92 +554,94 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 		}*/
 
 		// cry
-		buf += '<li class="resultheader"><h3>Cry</h3></li>';
+		if (pokemon.name !== 'Zalgo' && pokemon.name !== 'Weegee' && pokemon.name != 'Malleo') {
+			buf += '<li class="resultheader"><h3>Cry</h3></li>';
 
-		var cry = pokemon.spriteid;
+			var cry = pokemon.spriteid;
 
-		var digitalCry = ['Internet Explorer', 'Inori Aizawa', 'Microsoft Edge', 'Mozilla Firefox', 'Google Chrome', 'Recycle Bin'];
+			var digitalCry = ['Internet Explorer', 'Inori Aizawa', 'Microsoft Edge', 'Mozilla Firefox', 'Google Chrome', 'Recycle Bin'];
 
-		var hrtpCry = ['Sariel', 'Shingyoku', 'Shingyoku-Priest', 'Shingyoku-Priestess'];
+			var hrtpCry = ['Sariel', 'Shingyoku', 'Shingyoku-Priest', 'Shingyoku-Priestess'];
 
-		var pcbCry = ['Alice', 'Yuyuko', 'Ran'];
+			var pcbCry = ['Alice', 'Yuyuko', 'Ran'];
 
-		var inCry = ['Wriggle', 'Mystia', 'Eirin', 'Kaguya'];
+			var inCry = ['Wriggle', 'Mystia', 'Eirin', 'Kaguya'];
 
-		if (digitalCry.includes(pokemon.name)) {
-			cry = 'digital-entry';
-		}
-		else if (hrtpCry.includes(pokemon.name)) {
-			cry = 'hrtp-entry';
-		}
-		else if (pcbCry.includes(pokemon.name)) {
-			cry = 'pcb-entry';
-		}
-		else if (inCry.includes(pokemon.name)) {
-			cry = 'in-entry';
-		}
+			if (digitalCry.includes(pokemon.name)) {
+				cry = 'digital-entry';
+			}
+			else if (hrtpCry.includes(pokemon.name)) {
+				cry = 'hrtp-entry';
+			}
+			else if (pcbCry.includes(pokemon.name)) {
+				cry = 'pcb-entry';
+			}
+			else if (inCry.includes(pokemon.name)) {
+				cry = 'in-entry';
+			}
 
-		buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + cry + '.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + cry + '.mp3">Play</a></audio></li>';
+			buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + cry + '.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + cry + '.mp3">Play</a></audio></li>';
 
-		// faint cry
-		var faintCry = pokemon.spriteid;
-		buf += '<li class="resultheader"><h3>Faint Cry</h3></li>';
+			// faint cry
+			var faintCry = pokemon.spriteid;
+			buf += '<li class="resultheader"><h3>Faint Cry</h3></li>';
 
-		var touhouFaintCry = ['Flandre', 'Marisa', 'Lily White', 'Cirno', 'Achi Cirno', 'Reimu', 'Utsuho', 'Yuyuko', 'Remilia',
-			'Sakuya', 'Wriggle', 'Eirin', 'Kaguya', 'Tenshi', 'Suika', 'Letty', 'Keine', 'Keine-Hakutaku', 'Yumemi', 'Mokou',
-			'Yuugi', 'Komachi', 'Eiki', 'Yukari', 'Yamame', 'Iku', 'Medicine', 'Yuuka', 'Minoriko', 'Shizuha', 'Alice',
-			'Genjii', 'Maribel', 'Kogasa', 'Meiling', 'Patchouli', 'Suwako', 'Satori', 'Koishi', 'Nitori', 'Byakuren',
-			'Nue', 'Ichirin', 'Sunny Milk', 'Luna Child', 'Star Sapphire', 'Sanae', 'Kanako', 'Ran', 'Hina', 'Chen', 'Reisen',
-			'Parsee', 'Rin', 'Daiyousei', 'Yumeko', 'Rumia', 'Koakuma', 'Youmu', 'Mystia', 'Tewi', 'Aya', 'Kisume'];
+			var touhouFaintCry = ['Flandre', 'Marisa', 'Lily White', 'Cirno', 'Achi Cirno', 'Reimu', 'Utsuho', 'Yuyuko', 'Remilia',
+				'Sakuya', 'Wriggle', 'Eirin', 'Kaguya', 'Tenshi', 'Suika', 'Letty', 'Keine', 'Keine-Hakutaku', 'Yumemi', 'Mokou',
+				'Yuugi', 'Komachi', 'Eiki', 'Yukari', 'Yamame', 'Iku', 'Medicine', 'Yuuka', 'Minoriko', 'Shizuha', 'Alice',
+				'Genjii', 'Maribel', 'Kogasa', 'Meiling', 'Patchouli', 'Suwako', 'Satori', 'Koishi', 'Nitori', 'Byakuren',
+				'Nue', 'Ichirin', 'Sunny Milk', 'Luna Child', 'Star Sapphire', 'Sanae', 'Kanako', 'Ran', 'Hina', 'Chen', 'Reisen',
+				'Parsee', 'Rin', 'Daiyousei', 'Yumeko', 'Rumia', 'Koakuma', 'Youmu', 'Mystia', 'Tewi', 'Aya', 'Kisume'];
 
-		var seihouFaintCry = ['VIVIT', 'Angel VIVIT'];
+			var seihouFaintCry = ['VIVIT', 'Angel VIVIT'];
 
-		var telefangFaintCry = ['Yarrow', 'Doomsday', 'Kanzou', 'Hagumanoki', 'Ruscus', 'Ryuuguu'];
+			var telefangFaintCry = ['Yarrow', 'Doomsday', 'Kanzou', 'Hagumanoki', 'Ruscus', 'Ryuuguu'];
 
-		var digitalFaintCry = ['Blue Screen', 'Internet Explorer', 'Inori Aizawa', 'Microsoft Edge', 'Mozilla Firefox', 'Google Chrome', 'Recycle Bin'];
+			var digitalFaintCry = ['Blue Screen', 'Internet Explorer', 'Inori Aizawa', 'Microsoft Edge', 'Mozilla Firefox', 'Google Chrome', 'Recycle Bin'];
 
-		var labyrinthFaintCry = ['Hibachi', 'Hibachi 2', 'Evaccania DOOM', 'Berserk Maribel', 'Serpent of Chaos', '*** WINNER ***'];
+			var labyrinthFaintCry = ['Hibachi', 'Hibachi 2', 'Evaccania DOOM', 'Berserk Maribel', 'Serpent of Chaos', '*** WINNER ***'];
 
-		var gen4FaintCry = ['Ace Trainer', 'Crasher Wake', 'Dennis', 'Mega Dennis', 'Super Nerd', 'Veteran'];
+			var gen4FaintCry = ['Ace Trainer', 'Crasher Wake', 'Dennis', 'Mega Dennis', 'Super Nerd', 'Veteran'];
 
-		var hrtpFaintCry = ['Sariel', 'Konngara', 'Shingyoku', 'Shingyoku-Priest', 'Shingyoku-Priestess'];
+			var hrtpFaintCry = ['Sariel', 'Konngara', 'Shingyoku', 'Shingyoku-Priest', 'Shingyoku-Priestess'];
 
-		var angrybirdsFaintCry = ['Angry Bird', 'Big Brother'];
+			var angrybirdsFaintCry = ['Angry Bird', 'Big Brother'];
 
-		var shinyCry = ['Andross', 'Angry Bird', 'Big Brother', 'Ganondorf', 'Mario', 'Luigi', 'Bowser', 'Nyan Cat', 'Zeeky H. Bomb'];
+			var shinyCry = ['Andross', 'Angry Bird', 'Big Brother', 'Ganondorf', 'Mario', 'Luigi', 'Bowser', 'Nyan Cat', 'Zeeky H. Bomb'];
 
-		if (touhouFaintCry.includes(pokemon.name)) {
-			faintCry = 'touhou';
-		}
-		else if (seihouFaintCry.includes(pokemon.name)) {
-			faintCry = 'seihou';
-		}
-		else if (telefangFaintCry.includes(pokemon.name)) {
-			faintCry = 'telefang';
-		}
-		else if (digitalFaintCry.includes(pokemon.name)) {
-			faintCry = 'digital';
-		}
-		else if (labyrinthFaintCry.includes(pokemon.name)) {
-			faintCry = 'lot';
-		}
-		else if (gen4FaintCry.includes(pokemon.name)) {
-			faintCry = 'gen4';
-		}
-		else if (hrtpFaintCry.includes(pokemon.name)) {
-			faintCry = 'hrtp';
-		}
-		else if (angrybirdsFaintCry.includes(pokemon.name)) {
-			faintCry = 'angrybird';
-		}
+			if (touhouFaintCry.includes(pokemon.name)) {
+				faintCry = 'touhou';
+			}
+			else if (seihouFaintCry.includes(pokemon.name)) {
+				faintCry = 'seihou';
+			}
+			else if (telefangFaintCry.includes(pokemon.name)) {
+				faintCry = 'telefang';
+			}
+			else if (digitalFaintCry.includes(pokemon.name)) {
+				faintCry = 'digital';
+			}
+			else if (labyrinthFaintCry.includes(pokemon.name)) {
+				faintCry = 'lot';
+			}
+			else if (gen4FaintCry.includes(pokemon.name)) {
+				faintCry = 'gen4';
+			}
+			else if (hrtpFaintCry.includes(pokemon.name)) {
+				faintCry = 'hrtp';
+			}
+			else if (angrybirdsFaintCry.includes(pokemon.name)) {
+				faintCry = 'angrybird';
+			}
 
-		buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + faintCry + '-faint.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + faintCry + '-faint.mp3">Play</a></audio></li>';
+			buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + faintCry + '-faint.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + faintCry + '-faint.mp3">Play</a></audio></li>';
 
-		if (shinyCry.includes(pokemon.name)) {
-			buf += '<li class="resultheader"><h3>Shiny Cry</h3></li>';
-			buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-shiny.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-shiny.mp3">Play</a></audio></li>';
-			buf += '<li class="resultheader"><h3>Shiny Faint Cry</h3></li>';
-			buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-faint-shiny.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-faint-shiny.mp3">Play</a></audio></li>';
+			if (shinyCry.includes(pokemon.name)) {
+				buf += '<li class="resultheader"><h3>Shiny Cry</h3></li>';
+				buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-shiny.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-shiny.mp3">Play</a></audio></li>';
+				buf += '<li class="resultheader"><h3>Shiny Faint Cry</h3></li>';
+				buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-faint-shiny.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-faint-shiny.mp3">Play</a></audio></li>';
+			}
 		}
 
 		// still gen 5
