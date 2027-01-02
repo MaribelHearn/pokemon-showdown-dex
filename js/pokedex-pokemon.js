@@ -609,6 +609,8 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 
 			var shinyCry = ['Andross', 'Angry Bird', 'Big Brother', 'Ganondorf', 'Mario', 'Luigi', 'Bowser', 'Nyan Cat', 'Zeeky H. Bomb'];
 
+			var shinyFaintCry = ['Ganondorf', 'Zeeky H. Bomb'];
+
 			if (touhouFaintCry.includes(pokemon.name)) {
 				faintCry = 'touhou';
 			}
@@ -639,6 +641,9 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 			if (shinyCry.includes(pokemon.name)) {
 				buf += '<li class="resultheader"><h3>Shiny Cry</h3></li>';
 				buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-shiny.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-shiny.mp3">Play</a></audio></li>';
+			}
+
+			if (shinyFaintCry.includes(pokemon.name)) {
 				buf += '<li class="resultheader"><h3>Shiny Faint Cry</h3></li>';
 				buf += '<li class="content"><audio src="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-faint-shiny.mp3" controls="controls"><a href="' + Dex.resourcePrefix + 'audio/cries/' + pokemon.spriteid + '-faint-shiny.mp3">Play</a></audio></li>';
 			}
