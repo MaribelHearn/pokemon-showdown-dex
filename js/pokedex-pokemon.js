@@ -593,8 +593,6 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 				'Nue', 'Ichirin', 'Sunny Milk', 'Luna Child', 'Star Sapphire', 'Sanae', 'Kanako', 'Ran', 'Hina', 'Chen', 'Reisen',
 				'Parsee', 'Rin', 'Daiyousei', 'Yumeko', 'Rumia', 'Koakuma', 'Youmu', 'Mystia', 'Tewi', 'Aya', 'Kisume'];
 
-			var seihouFaintCry = ['VIVIT', 'Angel VIVIT'];
-
 			var telefangFaintCry = ['Yarrow', 'Doomsday', 'Kanzou', 'Hagumanoki', 'Ruscus', 'Ryuuguu'];
 
 			var digitalFaintCry = ['Blue Screen', 'Internet Explorer', 'Inori Aizawa', 'Microsoft Edge', 'Mozilla Firefox', 'Google Chrome', 'Recycle Bin'];
@@ -613,9 +611,6 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 
 			if (touhouFaintCry.includes(pokemon.name)) {
 				faintCry = 'touhou';
-			}
-			else if (seihouFaintCry.includes(pokemon.name)) {
-				faintCry = 'seihou';
 			}
 			else if (telefangFaintCry.includes(pokemon.name)) {
 				faintCry = 'telefang';
